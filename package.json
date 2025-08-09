@@ -1,0 +1,27 @@
+{
+  "name": "policy-app",
+  "version": "1.0.0",
+  "description": "Policy management APIs with worker threads, CPU monitor, and scheduler",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development nodemon server.js",
+    "gen-swagger": "node swagger-autogen.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^16.3.1",
+    "exceljs": "^4.4.0",
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "multer": "^2.0.2",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
